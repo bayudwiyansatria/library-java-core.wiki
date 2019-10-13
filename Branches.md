@@ -7,10 +7,10 @@ We only merge tested changes to the `master` branch. You can safely base branche
 Typically, everything in the master branch will be included in the next major release.
 The master branch should include all new features or major changes to `bayudwiyansatria/Library-Java-Core`.
 
-# Users/*
+# users/*
 
 The `user/*` branches are used to track released patch on releases. Only patches that are determined to fix important broken behaviour become part of these branches. You should *never* base any contributions on these branches.
 
-# Releases/*
+# releases/*
 
 Typically, everything in the master branch that have been tested and reviewed will be included in the `release` branches with versioning.
