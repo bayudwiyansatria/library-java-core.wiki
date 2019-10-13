@@ -9,14 +9,8 @@ The master branch should include all new features or major changes to `bayudwiya
 
 # Users/*
 
-
-<code>
-git remote add upstream git://github.com/erlang/otp.git
-</code>
-
-For background on this command, see "Forking a project":http://help.github.com/forking/.
+The `user/*` branches are used to track released patch on releases. Only patches that are determined to fix important broken behaviour become part of these branches. You should *never* base any contributions on these branches.
 
 # Releases/*
 
 Typically, everything in the master branch that have been tested and reviewed will be included in the `release` branches with versioning.
-
